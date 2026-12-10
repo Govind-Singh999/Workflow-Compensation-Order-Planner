@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "a",
+      "depends_on": [],
+      "compensatable": true
+    },
+    {
+      "id": "b",
+      "depends_on": [
+        "a"
+      ],
+      "compensatable": true
+    },
+    {
+      "id": "c",
+      "depends_on": [
+        "b"
+      ],
+      "compensatable": true
+    }
+  ],
+  "completed": [
+    "a",
+    "b",
+    "c"
+  ]
+}
